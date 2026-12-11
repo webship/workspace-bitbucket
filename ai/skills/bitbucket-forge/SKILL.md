@@ -70,6 +70,8 @@ other is no credential. With no credential the lists still answer for a public r
 The file is created mode 600 and the app password is masked on the Settings page. Never print it,
 never copy it into another file, and never commit the file.
 
+`label:` is the name of this plugin's menu button on a site row, instead of the provider's: one string, or one per language. Empty keeps the provider's name.
+
 ## Read a repository from a terminal
 
 For a public repository, the call the dashboard makes, without a credential. It only reads:

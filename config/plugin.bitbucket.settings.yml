@@ -9,3 +9,6 @@ username: CHANGE_ME
 email: CHANGE_ME
 # An app password (Personal settings → App passwords) with read on repositories, issues and pull requests.
 token: CHANGE_ME
+# The name of this plugin's menu button on a site row, instead of the provider's: one string, or one
+# per language, label: { en: Acme Cloud, ar: "سحابة أكمي" }. Empty keeps the provider's name.
+label: ""
