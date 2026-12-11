@@ -11,3 +11,7 @@ email:
 token:
   label: App password
   info: 'An app password (Personal settings → App passwords) with read on repositories, issues and pull requests.'
+label:
+  label: Menu button name
+  info: The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.
+  languages: true

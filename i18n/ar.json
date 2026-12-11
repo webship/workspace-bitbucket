@@ -1,0 +1,15 @@
+{
+  "A Bitbucket repository is workspace/name, or its clone URL.": "مستودع Bitbucket يُكتب workspace/name، أو رابط استنساخه.",
+  "Bitbucket": "Bitbucket",
+  "BITBUCKET": "BITBUCKET",
+  "Host": "المضيف",
+  "bitbucket.org (Bitbucket Cloud).": "bitbucket.org (Bitbucket Cloud).",
+  "Username": "اسم المستخدم",
+  "The Bitbucket username (not the email).": "اسم مستخدم Bitbucket (لا البريد الإلكتروني).",
+  "Commit email": "بريد الإيداعات",
+  "The address commits pushed there carry. Blank falls back to contributor.email.": "العنوان الذي تحمله الإيداعات المدفوعة إلى هناك. الفراغ يعود إلى contributor.email.",
+  "App password": "كلمة مرور التطبيق",
+  "An app password (Personal settings → App passwords) with read on repositories, issues and pull requests.": "كلمة مرور تطبيق (Personal settings → App passwords) بصلاحية القراءة على المستودعات والقضايا وطلبات السحب.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}
