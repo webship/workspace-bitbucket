@@ -1,5 +1,9 @@
 # @webship.co/workspace-bitbucket
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-bitbucket) · [GitHub](https://github.com/webship/workspace-bitbucket) · [Issues](https://github.com/webship/workspace-bitbucket/issues) · [Releases](https://github.com/webship/workspace-bitbucket/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/bitbucket) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Bitbucket for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **BITBUCKET**
 menu on every project whose git remote is on Bitbucket (open the repository, the open issues and
 pull requests, open one from the current branch, copy the clone URL), the repository chip on the
@@ -8,15 +12,17 @@ host. A provider of [`@webship.co/workspace-forge`](https://github.com/webship/w
 
 The lists come from the Bitbucket Cloud REST API (`/2.0/repositories/<workspace>/<repo>/issues`, `/pullrequests?state=OPEN`) with the username and app password as basic auth. Bitbucket has no CLI, so "New pull request" opens Bitbucket's own page for the current branch.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-bitbucket
+bash core/scripts/plugins.sh --require @webship.co/workspace-bitbucket
 bash core/scripts/plugins.sh --activate bitbucket --with-needs
 bash core/scripts/plugins.sh --install bitbucket      # carries the git.bitbucket block of settings.yml into plugin.bitbucket.settings.yml
 bash core/scripts/plugins.sh --configure bitbucket
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require bitbucket --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page.
 
